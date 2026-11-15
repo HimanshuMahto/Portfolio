@@ -3,7 +3,7 @@ import './skills.css';
 
 const GROUPS = [
   { label: 'Frontend',    items: ['React', 'TypeScript', 'Angular', 'RxJS', 'JavaScript', 'CSS'] },
-  { label: 'Backend',     items: ['Java', 'Spring Boot', 'Go', 'Node.js', 'Python', 'REST APIs'] },
+  { label: 'Backend',     items: ['Java', 'Spring Boot', 'Go', 'Rust', 'Node.js', 'Python', 'REST APIs'] },
   { label: 'Mobile',      items: ['Kotlin', 'Jetpack Compose', 'Android SDK'] },
   { label: 'Data & ML',   items: ['PostgreSQL', 'MongoDB', 'MySQL', 'TensorFlow', 'Firebase'] },
   { label: 'Tools',       items: ['Git', 'Postman', 'Figma'] },

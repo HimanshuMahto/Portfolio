@@ -1,6 +1,24 @@
 export const projectsData = [
   {
     id: 1,
+    title: 'API Autopilot',
+    category: 'AI',
+    description: 'An AI agent that tests your API like a curious senior QA engineer. Finds the OpenAPI spec on its own, plans multi-step experiments, and reports only bugs that reproduce from a clean start — saved as LLM-free scenarios you can replay in CI.',
+    techStack: ['Python', 'LLM Agents', 'OpenAPI', 'CLI'],
+    link: 'https://github.com/HimanshuMahto/API-Autopilot',
+    demoLink: 'https://api-autopilot.vercel.app',
+  },
+  {
+    id: 2,
+    title: 'Claude Companion',
+    category: 'Desktop',
+    description: 'Menu bar companion for Claude Code. A little ghost shows what every session is doing, and permission requests pop up in the corner with Allow, Deny or Go to terminal — driven by Claude Code hooks over a local HTTP bridge.',
+    techStack: ['Rust', 'Tauri', 'JavaScript', 'macOS'],
+    link: 'https://github.com/HimanshuMahto/claude-companion',
+    demoLink: null,
+  },
+  {
+    id: 3,
     title: 'NimbusStore',
     category: 'Backend',
     description: 'Cloudinary-style image processing service. JWT-authenticated uploads, nine composable transformations, and hash-deduplicated results so identical requests are served from disk instead of recomputed.',
@@ -9,7 +27,7 @@ export const projectsData = [
     demoLink: null,
   },
   {
-    id: 2,
+    id: 4,
     title: 'Ricochet',
     category: 'Backend',
     description: 'A caching reverse-proxy that sits in front of any origin, forwards requests, and serves repeats straight from memory — every response tagged X-Cache: HIT or MISS.',
@@ -18,7 +36,7 @@ export const projectsData = [
     demoLink: null,
   },
   {
-    id: 3,
+    id: 5,
     title: 'Preview Anything',
     category: 'Tools',
     description: 'Zero-config CLI that auto-detects and previews JavaScript projects — supports Next.js, Vite, CRA, Express, and static HTML with intelligent port allocation.',
@@ -27,7 +45,7 @@ export const projectsData = [
     demoLink: null,
   },
   {
-    id: 4,
+    id: 6,
     title: 'Kuikku',
     category: 'Tools',
     description: 'Privacy-first Chrome extension for quick note-taking and bookmarking. All data stored locally with real-time search — no server, no tracking.',
@@ -36,7 +54,16 @@ export const projectsData = [
     demoLink: null,
   },
   {
-    id: 5,
+    id: 7,
+    title: 'Chhath Geet',
+    category: 'Web',
+    description: 'A four-day Chhath Puja songbook: 24 geet over a painted ghat that is colour-graded per day, a YouTube-backed player with keyboard controls, and zero build step or dependencies.',
+    techStack: ['JavaScript', 'HTML', 'CSS', 'YouTube API'],
+    link: 'https://github.com/HimanshuMahto/ChhathPuja-Website',
+    demoLink: 'https://chathpuja.vercel.app',
+  },
+  {
+    id: 8,
     title: 'Focus Nest',
     category: 'Android',
     description: 'Productivity app built with Kotlin to help users manage focus sessions, track goals, and stay organized throughout the day.',
@@ -45,7 +72,7 @@ export const projectsData = [
     demoLink: null,
   },
   {
-    id: 6,
+    id: 9,
     title: 'Multiple Disease Predictor',
     category: 'ML',
     description: 'Fine-tuned ResNet101V2 on a chest X-ray dataset to 87.5% accuracy, then wired it into an Android prototype through a Flask REST API for real-time screening.',
