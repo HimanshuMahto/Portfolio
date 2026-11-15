@@ -1,9 +1,18 @@
+// Six projects at most. `featured` ones get a large card with highlights and a
+// visual (see ./visuals); the rest fill the grid below.
 export const projectsData = [
   {
     id: 1,
     title: 'API Autopilot',
-    category: 'AI',
-    description: 'An AI agent that tests your API like a curious senior QA engineer. Finds the OpenAPI spec on its own, plans multi-step experiments, and reports only bugs that reproduce from a clean start — saved as LLM-free scenarios you can replay in CI.',
+    category: 'AI · Testing',
+    featured: true,
+    visual: 'autopilot',
+    description: 'An AI agent that tests your API like a curious senior QA engineer — and reports only the bugs it can prove.',
+    highlights: [
+      'Finds the API on its own: reads FastAPI and Django projects, or discovers the OpenAPI spec on running Spring, NestJS, Express and Flask apps.',
+      'The LLM never touches the target. It proposes scenarios; a policy gateway checks every step and fixed oracles decide what counts as a bug.',
+      'A bug is reported only if it reproduces 2/2 from a clean start, then saved as a scenario CI can replay with no AI at all.',
+    ],
     techStack: ['Python', 'LLM Agents', 'OpenAPI', 'CLI'],
     link: 'https://github.com/HimanshuMahto/API-Autopilot',
     demoLink: 'https://api-autopilot.vercel.app',
@@ -11,8 +20,15 @@ export const projectsData = [
   {
     id: 2,
     title: 'Claude Companion',
-    category: 'Desktop',
-    description: 'Menu bar companion for Claude Code. A little ghost shows what every session is doing, and permission requests pop up in the corner with Allow, Deny or Go to terminal — driven by Claude Code hooks over a local HTTP bridge.',
+    category: 'Desktop · Dev tools',
+    featured: true,
+    visual: 'companion',
+    description: 'A menu bar ghost that shows what every Claude Code session is doing — and lets you answer permission requests without hunting for the tab.',
+    highlights: [
+      'Hooks into eight Claude Code events through a local HTTP bridge. When the app is off, the hook fails instantly and Claude behaves as if it was never installed.',
+      'A permission popup holds the hook open until you pick Allow, Deny or Go to terminal, falling back to the terminal prompt after nine minutes.',
+      'Built so a stray click can’t approve anything: the popup never takes focus and ignores clicks for 0.6s after it appears.',
+    ],
     techStack: ['Rust', 'Tauri', 'JavaScript', 'macOS'],
     link: 'https://github.com/HimanshuMahto/claude-companion',
     demoLink: null,
@@ -51,33 +67,6 @@ export const projectsData = [
     description: 'Privacy-first Chrome extension for quick note-taking and bookmarking. All data stored locally with real-time search — no server, no tracking.',
     techStack: ['JavaScript', 'Chrome API', 'HTML'],
     link: 'https://github.com/HimanshuMahto/Kuikku',
-    demoLink: null,
-  },
-  {
-    id: 7,
-    title: 'Chhath Geet',
-    category: 'Web',
-    description: 'A four-day Chhath Puja songbook: 24 geet over a painted ghat that is colour-graded per day, a YouTube-backed player with keyboard controls, and zero build step or dependencies.',
-    techStack: ['JavaScript', 'HTML', 'CSS', 'YouTube API'],
-    link: 'https://github.com/HimanshuMahto/ChhathPuja-Website',
-    demoLink: 'https://chathpuja.vercel.app',
-  },
-  {
-    id: 8,
-    title: 'Focus Nest',
-    category: 'Android',
-    description: 'Productivity app built with Kotlin to help users manage focus sessions, track goals, and stay organized throughout the day.',
-    techStack: ['Kotlin', 'Jetpack Compose', 'Android SDK'],
-    link: 'https://github.com/HimanshuMahto/Focus-Nest',
-    demoLink: null,
-  },
-  {
-    id: 9,
-    title: 'Multiple Disease Predictor',
-    category: 'ML',
-    description: 'Fine-tuned ResNet101V2 on a chest X-ray dataset to 87.5% accuracy, then wired it into an Android prototype through a Flask REST API for real-time screening.',
-    techStack: ['Python', 'TensorFlow', 'Flask', 'Android'],
-    link: 'https://github.com/HimanshuMahto/Multiple-Disease-Prediction',
     demoLink: null,
   },
 ];

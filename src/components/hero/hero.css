@@ -90,13 +90,6 @@
   color: var(--text);
 }
 
-.hero__status-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--ok);
-  flex-shrink: 0;
-}
 
 /* ── Links row ─── */
 .hero__links {

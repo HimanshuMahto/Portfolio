@@ -20,15 +20,14 @@ const STORY = [
   },
   {
     year: 'Now',
-    title: 'Sweating the details.',
-    body: 'Focused on system design, performance, and reliability. I care about the parts users never notice — because when they are right, everything just works.',
+    title: 'Building tools for developers.',
+    body: 'Leading the frontend of the React control-plane rewrite at Facets.cloud while shipping Spring APIs and Go CLI features. On the side: an AI agent that finds bugs in APIs, and a Rust/Tauri companion for Claude Code.',
   },
 ];
 
 const FACTS = [
   { key: 'Location', value: 'Bangalore, India' },
   { key: 'Education', value: 'B.Tech CS&E · 9.1 CGPA' },
-  { key: 'Status', value: 'Open to opportunities', available: true },
 ];
 
 const About = () => (
@@ -56,11 +55,10 @@ const About = () => (
         <Reveal delay={120}>
           <aside className="about__sidebar">
             <dl className="about__facts">
-              {FACTS.map(({ key, value, available }) => (
+              {FACTS.map(({ key, value }) => (
                 <div className="about__fact" key={key}>
                   <dt className="about__fact-key">{key}</dt>
                   <dd className="about__fact-value">
-                    {available && <span className="about__fact-dot" aria-hidden="true" />}
                     {value}
                   </dd>
                 </div>

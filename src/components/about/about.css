@@ -77,13 +77,6 @@
   color: var(--text);
 }
 
-.about__fact-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--ok);
-  flex-shrink: 0;
-}
 
 .about__cv-btn {
   width: 100%;

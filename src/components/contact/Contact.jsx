@@ -82,7 +82,7 @@ const Contact = () => {
               className="contact__github"
             >
               <GitHubIcon size={15} />
-              Open to full-time roles
+              Open to new opportunities
             </a>
           </Reveal>
 

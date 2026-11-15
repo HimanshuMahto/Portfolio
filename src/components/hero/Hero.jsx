@@ -30,9 +30,9 @@ const Hero = () => (
       </Reveal>
 
       <Reveal immediate delay={120} as="p" className="hero__tagline">
-        I build complete software systems — from REST APIs and backend services to
-        React frontends and Android apps — and ship features that scale for paying
-        customers.
+        I build developer platforms and the tools around them — React and
+        Java/Spring on the Facets.cloud control plane by day, AI agents and
+        developer tooling on the side.
       </Reveal>
 
       <Reveal immediate delay={180} className="hero__actions">
@@ -45,13 +45,6 @@ const Hero = () => (
       </Reveal>
 
       <Reveal immediate delay={240} className="hero__meta">
-        <div className="hero__meta-item">
-          <span className="hero__meta-label">Status</span>
-          <span className="hero__meta-value">
-            <span className="hero__status-dot" aria-hidden="true" />
-            Available
-          </span>
-        </div>
         {META.map(({ label, value }) => (
           <div className="hero__meta-item" key={label}>
             <span className="hero__meta-label">{label}</span>
