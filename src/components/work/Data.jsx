@@ -62,11 +62,11 @@ export const projectsData = [
   },
   {
     id: 5,
-    title: 'Preview Anything',
+    title: 'Kuikku',
     category: 'Tools',
-    description: 'Zero-config CLI that auto-detects and previews JavaScript projects — supports Next.js, Vite, CRA, Express, and static HTML with intelligent port allocation.',
-    techStack: ['TypeScript', 'Node.js', 'CLI'],
-    link: 'https://github.com/HimanshuMahto/Preveiw-Anything',
+    description: 'Privacy-first Chrome extension for quick note-taking and bookmarking. All data stored locally with real-time search — no server, no tracking.',
+    techStack: ['JavaScript', 'Chrome API', 'HTML'],
+    link: 'https://github.com/HimanshuMahto/Kuikku',
     demoLink: null,
   },
 ];
