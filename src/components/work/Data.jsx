@@ -34,6 +34,15 @@ export const projectsData = [
     demoLink: null,
   },
   {
+    id: 6,
+    title: 'Truck Route',
+    category: 'Full-stack · Maps',
+    description: 'Helps a truck driver pick the safest route. Samples the weather at each checkpoint for the time the truck will actually reach it, scores wind, rain, snow, fog and ice against the load, and recommends the safest of three routes.',
+    techStack: ['React', 'TypeScript', 'Django', 'Leaflet'],
+    link: 'https://github.com/HimanshuMahto/Truck-Route',
+    demoLink: 'https://spotter-assessment-3emy.onrender.com',
+  },
+  {
     id: 3,
     title: 'NimbusStore',
     category: 'Backend',
@@ -58,15 +67,6 @@ export const projectsData = [
     description: 'Zero-config CLI that auto-detects and previews JavaScript projects — supports Next.js, Vite, CRA, Express, and static HTML with intelligent port allocation.',
     techStack: ['TypeScript', 'Node.js', 'CLI'],
     link: 'https://github.com/HimanshuMahto/Preveiw-Anything',
-    demoLink: null,
-  },
-  {
-    id: 6,
-    title: 'Kuikku',
-    category: 'Tools',
-    description: 'Privacy-first Chrome extension for quick note-taking and bookmarking. All data stored locally with real-time search — no server, no tracking.',
-    techStack: ['JavaScript', 'Chrome API', 'HTML'],
-    link: 'https://github.com/HimanshuMahto/Kuikku',
     demoLink: null,
   },
 ];
